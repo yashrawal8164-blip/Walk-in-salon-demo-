@@ -1,0 +1,6 @@
+{
+  "name": "Walk In Unisex Salon",
+  "description": "Experience professional hair, beauty, and grooming services for everyone at Walk In Unisex Salon. Explore our treatments, gallery, and request an appointment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
